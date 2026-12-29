@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "build_id": "sha256:e6ac7bf17d3304354668f3d51a3b3f4d8d8b60239841403b78163ff749926416",
+  "ksor_version": "0.0.86",
+  "okf": {
+    "version": "0.2",
+    "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
+    "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
+  },
+  "source_commit": "ff687b7e6b479d622824e6d97a36cba25fd3bd0a",
+  "dirty": true,
+  "as_of": "2026-12-29T17:44:58.547Z",
+  "drafts": "hidden",
+  "instance_sha256": "1fbe192e8cbbd560bbe660ecb80d3b8433945b200304dcd28ac78b9f2d77b204",
+  "policy_sha256": "5c2294e89cff67db97a66e70e0c238ea827eb8c7c9869a70301db8deacd2e15c",
+  "people_sha256": "bcc6699a1c85a168f228e5c404b35b4f61b6a234ecd97b81da89a93d7a237942",
+  "ledger_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "ledger_entries": [],
+  "audiences": {
+    "registry": [],
+    "viewers": {
+      "public": [
+        "public"
+      ]
+    }
+  },
+  "documents": [
+    {
+      "path": "policies/refunds.md",
+      "sha256": "3917e5cb44d8c3a134a2b0b525e3593fdb54df29bb06dbe349509502920d8239",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    }
+  ],
+  "companions": [],
+  "assets": [],
+  "indexes": [
+    {
+      "path": "index.md",
+      "sha256": "8a0d55184bac2a00785d5bcb11ffcc04722612622577ba17591c8a400dd8f3bb"
+    },
+    {
+      "path": "policies/index.md",
+      "sha256": "408c716a446e92c796d3a450420f4c5a1d682a016f502f01767e6c4014b8041c"
+    }
+  ],
+  "bundles": [
+    {
+      "viewer": "public",
+      "sha256": "4b6f410a94bea69ec5c33643f15f0f6c682d7481feb61d23485559e9c5221861",
+      "files": 3
+    }
+  ]
+}

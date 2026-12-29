@@ -1,8 +1,8 @@
 ---
 format: 2
 name: handbook
-title: KSoR
-description: What a Knowledge System of Record is, how a project climbs the governance ladder, and which surfaces publish the same governed knowledge.
+title: Refund and Customer Policies
+description: Our refund and customer policies, current versions only.
 toolchain:
   requires: ">=0.0.86"
   scaffolded: "0.0.86"
@@ -33,41 +33,14 @@ database:
 #   url: https://records.example.com
 ---
 
-This record is authoritative for what a Knowledge System of Record is, how a
-project climbs the governance ladder, and which surfaces the same governed
-knowledge is published through. It does not cover the CLI's release history or
-the internals of the retrieval kernel.
+This record is authoritative for our refund and customer policies, current
+versions only.
 
-Write and govern the knowledge once; every surface here derives from it. When a
-slide deck, a wiki page or a model's memory disagrees with this record, this
-record wins.
+It does not cover individual orders, prices, staff policies, or old versions of
+a policy. These are close to its subject, and people will ask about them: say
+that this record does not cover them, and do not answer from anywhere else.
 
-## This is a starter, and it is yours to replace
-
-Everything above describes KSoR itself. It ships filled in so that a fresh
-project has a real governed corpus on the first `npm run dev` — five approved
-documents, three of them inside a folder, and one carrying a summary
-companion — instead of an empty shelf and a placeholder.
-The documents live in `knowledge/`; delete them as your own knowledge arrives.
-
-Be deliberate about replacing it, because a starter that describes the wrong
-thing describes it _everywhere_. Four things here are read by every surface:
-
-- **`title:`** is the display title — the human name every page leads with and
-  the heading of the record's root index.
-- **`name:`** is `handbook` now, and it is public too: the home page,
-  `llms.txt` and every citation show it. Choose it before you publish for the
-  first time. Changed later, it is a new record to the database (`npm run grant`,
-  then `npm run refresh`), and citations made before keep the old one.
-- **`description:`** is one sentence that seeds `llms.txt` and the MCP
-  discovery document.
-- **This body** is the MCP server's instructions, handed in full to every
-  connecting agent; its first paragraph is this record's scope, which the site
-  publishes. A record published with it unchanged will tell an agent — quite
-  accurately, and quite uselessly for you — that it is authoritative for what
-  a Knowledge System of Record is.
-
-Ask your coding agent to run the **intake interview** (it knows how — see
-`.agents/skills/intake-interview/`), answer its questions, and let it write
-this document with you. Replace those four and every surface follows,
-because every surface reads them from here.
+It is read by people and by AI assistants. Decline firmly when the record does
+not hold the answer: "not in this corpus" is a correct answer, and a confident
+wrong one is worse. Where a document lists an open question, say that it is
+open and do not settle it.
