@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "build_id": "sha256:e6ac7bf17d3304354668f3d51a3b3f4d8d8b60239841403b78163ff749926416",
+  "build_id": "sha256:36b4fa5a289271859b541c7778d01207d41c55459872d195d7de8e014bd69c8f",
   "ksor_version": "0.0.86",
   "okf": {
     "version": "0.2",
@@ -8,10 +8,10 @@
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
   "source_commit": "2a3fcef87164815e7127e9ca38e7e8a00e4e78de",
-  "dirty": false,
-  "as_of": "2026-12-30T16:14:55.191Z",
+  "dirty": true,
+  "as_of": "2026-12-30T17:05:31.436Z",
   "drafts": "hidden",
-  "instance_sha256": "1fbe192e8cbbd560bbe660ecb80d3b8433945b200304dcd28ac78b9f2d77b204",
+  "instance_sha256": "b802df21994b57c6cdaf24040a9d2ff5b6a1e023c914c0554e85b90b066d58a2",
   "policy_sha256": "5c2294e89cff67db97a66e70e0c238ea827eb8c7c9869a70301db8deacd2e15c",
   "people_sha256": "bcc6699a1c85a168f228e5c404b35b4f61b6a234ecd97b81da89a93d7a237942",
   "ledger_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",

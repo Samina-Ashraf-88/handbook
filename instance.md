@@ -29,8 +29,8 @@ database:
 # The website's own public address, once it has one. Without it the site still
 # works, but /sitemap.xml is published empty, so search engines are not told
 # which pages there are.
-# site:
-#   url: https://records.example.com
+site:
+  url: https://handbook-opal-gamma.vercel.app
 ---
 
 This record is authoritative for our refund and customer policies, current
